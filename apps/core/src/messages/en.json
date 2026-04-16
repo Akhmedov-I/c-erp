@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "groups": {
+      "main":         "Main",
+      "construction": "Construction",
+      "procurement":  "Supply & Procurement",
+      "finance":      "Finance",
+      "hr":           "Personnel",
+      "documents":    "Documents",
+      "system":       "System"
+    },
+    "items": {
+      "dashboard":       "Dashboard",
+      "ai_copilot":      "AI Assistant",
+      "projects":        "Project Management",
+      "equipment":       "Equipment & MTO",
+      "hse":             "Health & Safety (HSE)",
+      "procurement":     "Procurement",
+      "pr_requests":     "Requests (PR)",
+      "rfq":             "Request for Quotation",
+      "proposals":       "Proposals",
+      "comparison":      "Comparison Sheets",
+      "vendors":         "Vendor List",
+      "tenders":         "Tenders",
+      "orders":          "Orders / Contracts",
+      "logistics":       "Logistics",
+      "warehouse":       "Warehouse",
+      "subcontractors":  "Subcontractors",
+      "finance":         "Budget & Finance",
+      "treasury":        "Treasury",
+      "contracts":       "Contracts",
+      "hr":              "HR Management",
+      "documents":       "Documents",
+      "reporting":       "Reporting",
+      "settings":        "Settings"
+    }
+  },
+  "common": {
+    "search_placeholder": "Search...",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "export": "Export",
+    "import": "Import",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "forgot_password": "Forgot password?",
+    "sign_in": "Sign In",
+    "sign_in_subtitle": "Enter your credentials to access the ERP system",
+    "show_password": "Show password",
+    "hide_password": "Hide password",
+    "error_invalid": "Invalid email or password",
+    "error_generic": "Login error. Please try again."
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to ERP System"
+  },
+  "Procurement": {
+    "dashboard": "Procurement Dashboard",
+    "subtitle": "Analytics and monitoring of the Procure-to-Pay process",
+    "new_request": "New Request",
+    "stats": {
+      "total_pr": "Total Requests (PR)",
+      "new_7d": "New (7 days)",
+      "pending": "Pending Approval",
+      "in_tender": "In Tender / RFQ",
+      "closed": "Closed / Completed"
+    },
+    "stages": {
+      "distribution": "Distribution by Stages"
+    },
+    "quick_nav": {
+      "requests": "Requests (PR)",
+      "vendors": "Vendor List",
+      "rfq": "Requests for Quotation",
+      "tenders": "Tenders",
+      "orders": "Orders/Contracts",
+      "records": "records"
+    },
+    "recent": {
+      "title": "Recent Purchase Requests",
+      "subtitle": "Requiring attention and recently created",
+      "all_requests": "All Requests"
+    }
+  }
+}
+

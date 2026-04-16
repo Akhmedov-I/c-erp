@@ -1,0 +1,38 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. User profiles & settings
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // 2. Core Procurement Workflow
+    match /purchase_requests/{id}   { allow read, write: if request.auth != null; }
+    match /lots/{id}                { allow read, write: if request.auth != null; }
+    match /vendors/{id}             { allow read, write: if request.auth != null; }
+    match /rfqs/{id}                { allow read, write: if request.auth != null; }
+    match /commercial_proposals/{id} { allow read, write: if request.auth != null; }
+    match /comparison_sheets/{id}   { allow read, write: if request.auth != null; }
+    match /purchase_orders/{id}     { allow read, write: if request.auth != null; }
+    match /service_acts/{id}        { allow read, write: if request.auth != null; }
+    match /deliveries/{id}          { allow read, write: if request.auth != null; }
+    
+    // 3. System Configuration
+    match /approval_configs/{id}    { allow read, write: if request.auth != null; }
+    
+    // 4. Project Metadata
+    match /projects/{projectId} {
+      allow read, write: if request.auth != null;
+    }
+
+    // 5. Shared modules (Business Modeling, etc.)
+    match /canvas_analyses/{id}     { allow read, write: if request.auth != null; }
+    match /jtbd_analyses/{id}       { allow read, write: if request.auth != null; }
+
+    // Fallback: Deny all other access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

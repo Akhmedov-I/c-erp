@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "groups": {
+      "main":         "Главная",
+      "construction": "Строительство",
+      "procurement":  "Поставки и Закупки",
+      "finance":      "Финансы",
+      "hr":           "Персонал",
+      "documents":    "Документы",
+      "system":       "Система"
+    },
+    "items": {
+      "dashboard":       "Дашборд",
+      "ai_copilot":      "AI Ассистент",
+      "projects":        "Управление проектами",
+      "equipment":       "Техника и МТО",
+      "hse":             "Охрана труда (HSE)",
+      "procurement":     "Закупки",
+      "pr_requests":     "Заявки (PR)",
+      "rfq":             "Запрос на КП",
+      "proposals":       "Комм. предложения",
+      "comparison":      "Сравн. ведомости",
+      "vendors":         "Вендор-лист",
+      "tenders":         "Тендеры",
+      "orders":          "Заказы / Контракты",
+      "logistics":       "Логистика",
+      "warehouse":       "Склад",
+      "subcontractors":  "Субподрядчики",
+      "finance":         "Бюджет и Финансы",
+      "treasury":        "Казначейство",
+      "contracts":       "Контракты",
+      "hr":              "Управление персоналом",
+      "documents":       "Документы",
+      "reporting":       "Отчётность",
+      "settings":        "Настройки"
+    }
+  },
+  "common": {
+    "search_placeholder": "Поиск...",
+    "loading": "Загрузка...",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "add": "Добавить",
+    "close": "Закрыть",
+    "confirm": "Подтвердить",
+    "back": "Назад",
+    "next": "Далее",
+    "submit": "Отправить",
+    "export": "Экспорт",
+    "import": "Импорт",
+    "all": "Все",
+    "none": "Нет",
+    "yes": "Да",
+    "no": "Нет"
+  },
+  "auth": {
+    "login": "Войти",
+    "logout": "Выйти",
+    "email": "Email",
+    "password": "Пароль",
+    "forgot_password": "Забыли пароль?",
+    "sign_in": "Войти в систему",
+    "sign_in_subtitle": "Введите данные для доступа к ERP системе",
+    "show_password": "Показать пароль",
+    "hide_password": "Скрыть пароль",
+    "error_invalid": "Неверный email или пароль",
+    "error_generic": "Ошибка входа. Попробуйте снова."
+  },
+  "Dashboard": {
+    "title": "Дашборд",
+    "welcome": "Добро пожаловать в ERP систему"
+  },
+  "Procurement": {
+    "dashboard": "Дашборд закупок",
+    "subtitle": "Аналитика и мониторинг процесса закупок (Procure-to-Pay)",
+    "new_request": "Новая заявка",
+    "stats": {
+      "total_pr": "Всего заявок (PR)",
+      "new_7d": "Новые (7 дней)",
+      "pending": "На согласовании",
+      "in_tender": "В тендере / КП",
+      "closed": "Закрыто / Выполнено"
+    },
+    "stages": {
+      "distribution": "Распределение по этапам"
+    },
+    "quick_nav": {
+      "requests": "Заявки (PR)",
+      "vendors": "Вендор-лист",
+      "rfq": "Запросы на КП",
+      "tenders": "Тендеры",
+      "orders": "Заказы/Контракты",
+      "records": "записей"
+    },
+    "recent": {
+      "title": "Последние заявки на закупку",
+      "subtitle": "Требующие внимания и недавно созданные",
+      "all_requests": "Все заявки"
+    }
+  }
+}
+

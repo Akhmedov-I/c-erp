@@ -1,0 +1,61 @@
+# ── Node.js ───────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Build outputs ─────────────────────────────────────────
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# ── Environment variables — NEVER commit secrets ──────────
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# ── Firebase ──────────────────────────────────────────────
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# ── Genkit / AI ───────────────────────────────────────────
+.genkit/
+
+# ── TypeScript ────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Editor ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Temp / scratch ────────────────────────────────────────
+*.py
+test_write.txt
